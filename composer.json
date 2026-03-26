@@ -1,0 +1,31 @@
+{
+    "name": "vicistack/vicidial-lead-scoring-ml",
+    "description": "Machine Learning Lead Scoring for VICIdial: Prioritize Your Best Leads",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "lead",
+        "scoring"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-lead-scoring-ml/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialLeadScoringMl\\": "src/"
+        }
+    }
+}
